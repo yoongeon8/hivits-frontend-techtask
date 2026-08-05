@@ -1,0 +1,74 @@
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .card {
+    display: grid;
+    grid-template-columns: 84px 1fr;
+    gap: 16px;
+    padding: 16px;
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+  }
+  
+  .thumb {
+    width: 84px;
+    height: 120px;
+    background: linear-gradient(
+      100deg,
+      var(--paper) 30%,
+      #e2dcc7 50%,
+      var(--paper) 70%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.3s ease-in-out infinite;
+  }
+  
+  .lines {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-top: 6px;
+  }
+  
+  .line {
+    height: 12px;
+    border-radius: 2px;
+    background: linear-gradient(
+      100deg,
+      var(--paper) 30%,
+      #e2dcc7 50%,
+      var(--paper) 70%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 1.3s ease-in-out infinite;
+  }
+  
+  .short {
+    width: 40%;
+    height: 9px;
+  }
+  
+  .medium {
+    width: 70%;
+  }
+  
+  @keyframes shimmer {
+    0% {
+      background-position: 200% 0;
+    }
+    100% {
+      background-position: -200% 0;
+    }
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+    .thumb,
+    .line {
+      animation: none;
+    }
+  }
+  

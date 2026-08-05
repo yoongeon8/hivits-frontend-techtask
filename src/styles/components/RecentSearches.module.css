@@ -1,0 +1,62 @@
+.wrapper {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+  }
+  
+  .title {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin-right: 4px;
+  }
+  
+  .list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .chip {
+    display: flex;
+    align-items: center;
+    background: var(--card);
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  
+  .chipButton {
+    background: none;
+    border: none;
+    padding: 5px 4px 5px 12px;
+    font-size: 13px;
+    color: var(--ink-soft);
+    cursor: pointer;
+  }
+  
+  .chipButton:hover {
+    color: var(--stamp-teal-ink);
+  }
+  
+  .removeButton {
+    background: none;
+    border: none;
+    padding: 5px 10px 5px 6px;
+    font-size: 14px;
+    line-height: 1;
+    color: var(--ink-faint);
+    cursor: pointer;
+  }
+  
+  .removeButton:hover {
+    color: var(--stamp-red);
+  }
+  
