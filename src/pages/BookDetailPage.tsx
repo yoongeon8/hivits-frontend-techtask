@@ -4,7 +4,7 @@ import { BookApiError, getBookByIsbn } from "../api/kakaoBook";
 import type { KakaoBook } from "../api/types";
 import { LoadingSpinner } from "../components/LoadingSpinner";
 import { ErrorState } from "../components/ErrorState";
-import styles from "./BookDetailPage.module.css";
+import styles from "../styles/pages/BookDetailPage.module.css";
 
 interface LocationState {
   book?: KakaoBook;

@@ -1,5 +1,5 @@
 import type { ChangeEvent } from "react";
-import styles from "./SearchBar.module.css";
+import styles from "../styles/components/SearchBar.module.css";
 
 interface SearchBarProps {
   value: string;

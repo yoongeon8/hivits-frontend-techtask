@@ -1,4 +1,4 @@
-import styles from "./LoadingSpinner.module.css";
+import styles from "../styles/components/LoadingSpinner.module.css";
 
 interface LoadingSpinnerProps {
   label?: string;

@@ -1,4 +1,4 @@
-import styles from "./RecentSearches.module.css";
+import styles from "../styles/components/RecentSearches.module.css";
 
 interface RecentSearchesProps {
   items: string[];
