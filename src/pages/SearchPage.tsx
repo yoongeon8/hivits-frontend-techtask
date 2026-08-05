@@ -7,7 +7,7 @@ import { useDebounce } from "../hooks/useDebounce";
 import { useBookSearch } from "../hooks/useBookSearch";
 import { useRecentSearches } from "../hooks/useRecentSearches";
 import { useScrollRestoration } from "../hooks/useScrollRestoration";
-import styles from "./SearchPage.module.css";
+import styles from "../styles/pages/SearchPage.module.css";
 
 export function SearchPage() {
   const [searchParams, setSearchParams] = useSearchParams();

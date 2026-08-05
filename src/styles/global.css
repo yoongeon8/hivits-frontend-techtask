@@ -1,0 +1,83 @@
+@import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap");
+
+:root {
+  /* ---- 컬러: 도서관 목록 카드(index card) 톤 ---- */
+  --paper: #ece5d2;
+  --card: #faf7ec;
+  --ink: #23281f;
+  --ink-soft: #5c6353;
+  --ink-faint: #8b9080;
+  --rule: #c7bd9c;
+  --rule-strong: #9c9270;
+  --stamp-teal: #1f6f5c;
+  --stamp-teal-ink: #0f3a30;
+  --stamp-red: #a83b2c;
+  --stamp-red-bg: #f4e3de;
+
+  /* ---- 타이포 ---- */
+  --font-display: "Source Serif 4", Georgia, serif;
+  --font-mono: "IBM Plex Mono", "Courier New", monospace;
+  --font-body: "Inter", -apple-system, "Apple SD Gothic Neo", "Malgun Gothic",
+    sans-serif;
+
+  /* ---- 레이아웃 ---- */
+  --max-width: 880px;
+  --radius: 3px;
+  --shadow-card: 0 1px 0 var(--rule), 0 8px 16px -12px rgba(35, 40, 31, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--paper);
+  background-image: radial-gradient(
+      circle at 1px 1px,
+      rgba(35, 40, 31, 0.06) 1px,
+      transparent 0
+    );
+  background-size: 22px 22px;
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--stamp-teal);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
