@@ -1,0 +1,43 @@
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 40px 20px;
+    text-align: center;
+    background: var(--stamp-red-bg);
+    border: 1px dashed var(--stamp-red);
+    border-radius: var(--radius);
+  }
+  
+  .badge {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    color: var(--stamp-red);
+    border: 1px solid var(--stamp-red);
+    border-radius: 999px;
+    padding: 3px 10px;
+    transform: rotate(-2deg);
+  }
+  
+  .message {
+    margin: 0;
+    color: var(--ink);
+    font-size: 14px;
+  }
+  
+  .retryButton {
+    padding: 8px 18px;
+    font-size: 13px;
+    color: #fff;
+    background: var(--stamp-red);
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+  }
+  
+  .retryButton:hover {
+    filter: brightness(1.08);
+  }
+  

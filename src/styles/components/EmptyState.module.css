@@ -1,0 +1,30 @@
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 56px 20px;
+    text-align: center;
+    border: 1px dashed var(--rule-strong);
+    border-radius: var(--radius);
+  }
+  
+  .callNumber {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    color: var(--ink-faint);
+  }
+  
+  .message {
+    margin: 0;
+    font-size: 15px;
+    color: var(--ink);
+  }
+  
+  .hint {
+    margin: 0;
+    font-size: 13px;
+    color: var(--ink-faint);
+  }
+  
